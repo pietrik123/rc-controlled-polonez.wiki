@@ -1,7 +1,7 @@
 Welcome to the rc-controlled-polonez wiki!
 
 # Introduction and overview
-This is a project about creating RC controlled car based on legendary FSO Polonez, which was produced in Poland.
+This is a project about creating RC controlled car based on legendary FSO Polonez, which was produced in Poland (1978-2002).
 The RC car will be remote controlled by Android application installed on smartphone. 
 
 # Technologies & Tools
